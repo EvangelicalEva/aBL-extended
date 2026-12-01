@@ -9559,7 +9559,6 @@
 ||grattage.com^
 ||grayvee.com^
 ||grazzier.hopto.org^
-||greasyfork.org^
 ||great-nude.com^
 ||greatblackass.com^
 ||greatclips.click^
@@ -10156,6 +10155,7 @@
 ||hentaigo.com^
 ||hentaigonzo.com^
 ||hentaihand.com^
+||hentaihaven.com^
 ||hentaihaven.me^
 ||hentaihaven.org^
 ||hentaihaven.red^
@@ -19771,6 +19771,7 @@
 ||ruenu.com^
 ||ruero.com^
 ||rukplaza.com^
+||rule34.lol^
 ||rule-34.ne^
 ||rule34.top^
 ||rule34.us^
